@@ -1,0 +1,29 @@
+.rank-frequency-chart {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.rank-frequency-chart .grid path {
+  stroke-width: 0;
+}
+
+.rank-frequency-chart .grid line {
+  stroke: #333;
+  stroke-opacity: 0.5;
+}
+
+.rank-frequency-chart text {
+  font-size: 12px;
+}
+
+.rank-frequency-chart .domain {
+  stroke: #555;
+}
+
+.rank-frequency-chart .tick line {
+  stroke: #555;
+}
+
+.rank-freq-tooltip {
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}

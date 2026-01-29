@@ -1,0 +1,252 @@
+.overview-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #e94560;
+  margin-bottom: 0.5rem;
+  letter-spacing: -1px;
+}
+
+.hero .subtitle {
+  font-size: 1.3rem;
+  color: #a0a0a0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.intro-section {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  border: 1px solid #0f3460;
+}
+
+.intro-section h2 {
+  color: #e94560;
+  margin-bottom: 1rem;
+}
+
+.intro-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #d0d0d0;
+  margin-bottom: 1rem;
+}
+
+.intro-section p:last-child {
+  margin-bottom: 0;
+}
+
+.metrics-overview {
+  margin-bottom: 3rem;
+}
+
+.big-number-card {
+  background: linear-gradient(135deg, #e94560 0%, #c23a51 100%);
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.big-number {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+}
+
+.big-label {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.big-context {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.metric-card {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  border: 1px solid #0f3460;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e94560;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lorenz-section {
+  margin-bottom: 3rem;
+}
+
+.lorenz-section h2 {
+  color: #e94560;
+  margin-bottom: 1rem;
+}
+
+.lorenz-section p {
+  color: #d0d0d0;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.lorenz-container {
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  border: 1px solid #0f3460;
+}
+
+.top-answers-section {
+  margin-bottom: 3rem;
+}
+
+.top-answers-section h2 {
+  color: #e94560;
+  margin-bottom: 0.5rem;
+}
+
+.top-answers-section p {
+  color: #a0a0a0;
+  margin-bottom: 1.5rem;
+}
+
+.top-answers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.top-answer-card {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #0f3460;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.top-answer-card:hover {
+  transform: translateY(-2px);
+  border-color: #e94560;
+}
+
+.top-answer-card .rank {
+  font-size: 0.8rem;
+  color: #e94560;
+  font-weight: 600;
+}
+
+.top-answer-card .answer {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 2px;
+}
+
+.top-answer-card .count {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.cta-section h2 {
+  color: #e94560;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.cta-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-decoration: none;
+  border: 1px solid #0f3460;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.cta-card:hover {
+  transform: translateY(-4px);
+  border-color: #e94560;
+}
+
+.cta-card h3 {
+  color: #e94560;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.cta-card p {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .big-number {
+    font-size: 3.5rem;
+  }
+
+  .overview-page {
+    padding: 1rem;
+  }
+}

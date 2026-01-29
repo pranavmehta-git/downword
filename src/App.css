@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.app-footer {
+  background: #1a1a2e;
+  border-top: 1px solid #0f3460;
+  padding: 2rem;
+  text-align: center;
+  margin-top: auto;
+}
+
+.app-footer p {
+  color: #888;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.app-footer .footer-note {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #555;
+}
