@@ -1,0 +1,24 @@
+.lorenz-chart {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.lorenz-chart .grid path {
+  stroke-width: 0;
+}
+
+.lorenz-chart .grid line {
+  stroke: #333;
+  stroke-opacity: 0.5;
+}
+
+.lorenz-chart text {
+  font-size: 12px;
+}
+
+.lorenz-chart .domain {
+  stroke: #555;
+}
+
+.lorenz-chart .tick line {
+  stroke: #555;
+}
